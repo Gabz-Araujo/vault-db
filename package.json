@@ -1,0 +1,45 @@
+{
+  "name": "vault-db",
+  "version": "0.1.0",
+  "description": "Local-first deterministic storage and search engine for Markdown knowledge bases",
+  "keywords": [
+    "markdown",
+    "knowledge-base",
+    "storage-engine",
+    "wal",
+    "search",
+    "bm25",
+    "hnsw",
+    "local-first"
+  ],
+  "homepage": "https://github.com/Gabz-Araujo/vault-db#readme",
+  "bugs": "https://github.com/Gabz-Araujo/vault-db/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gabz-Araujo/vault-db.git"
+  },
+  "license": "MIT",
+  "author": "Gabz-Araujo <g.cardoso.araujo@gmail.com>",
+  "type": "module",
+  "engines": {
+    "node": ">=22.2.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "check": "biome check .",
+    "format": "biome format --write ."
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^26.6.12",
+    "fast-check": "^4.11.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
